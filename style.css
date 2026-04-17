@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+  }
+  
+  .todo-card {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .todo-header {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  
+  .todo-header h2 {
+    font-size: 18px;
+    margin: 0;
+  }
+  
+  .completed h2 {
+    text-decoration: line-through;
+    opacity: 0.6;
+  }
+  
+  .todo-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .priority {
+    font-weight: bold;
+  }
+  
+  .priority.low { color: green; }
+  .priority.medium { color: orange; }
+  .priority.high { color: red; }
+  
+  .status {
+    font-size: 14px;
+    font-weight: bold;
+  }
+  
+  .todo-time {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    color: #555;
+  }
+  
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0;
+    list-style: none;
+  }
+  
+  .tags li {
+    background: #eef2ff;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+  }
+  
+  .todo-actions {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  button {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #eee;
+  }
+  
+  button:focus {
+    outline: 2px solid #333;
+  }
